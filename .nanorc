@@ -1,0 +1,6 @@
+set autoindent
+set boldtext
+set mouse
+set tabesize 4
+set keybolor blue,red
+
